@@ -1,0 +1,3 @@
+# Required bundled font asset
+
+The supplied practical explicitly requires Poppins bundled with the app. This source archive does **not** include Poppins font binaries because no licensed font file was available in the authoring environment. Do not substitute a runtime Google Fonts fetch. Before submission, obtain Poppins under its applicable open font licence, place the regular, medium and semibold TTF files in this folder, declare the `Poppins` family and weights under `flutter.fonts` in `pubspec.yaml`, and verify that the app does not fall back to a system font. This is a hard release gate, not a completed requirement.

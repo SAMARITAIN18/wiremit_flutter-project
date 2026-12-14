@@ -1,0 +1,31 @@
+name: wiremit_mobile
+description: Wiremit Flutter take-home practical
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  local_auth: ^2.3.0
+  flutter_secure_storage: ^9.2.2
+  file_picker: ^8.1.2
+  cryptography: ^2.7.0
+  path_provider: ^2.1.4
+  permission_handler: ^11.3.1
+  camera: ^0.11.0+2
+  wm_ui:
+    path: packages/wm_ui
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/dashboard.json
